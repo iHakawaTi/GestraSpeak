@@ -1,0 +1,9 @@
+# Python 3.8 to 3.10 (PySide2 has no wheels for newer versions)
+opencv-python
+mediapipe
+cvzone
+numpy
+# The Teachable Machine .h5 model loads with TensorFlow/Keras 2, not Keras 3
+tensorflow>=2.9,<2.16
+pyttsx3
+PySide2
